@@ -93,7 +93,7 @@ export default function Home() {
   return <main>
     <div className="announcement">ПЕКАРНЯ «СКЛАДЕНЬ» <span>ХЛЕБ ЕСТЬ ЖИЗНЬ</span><a href="#order-info">УСЛОВИЯ ЗАКАЗА ↗</a></div>
     <header className="site-header">
-      <a className="brand" href="#" aria-label="Складень — на главную"><span><b className="brand-name">СКЛАДЕНЬ</b><small>ПЕКАРНЯ · МОСКВА</small></span></a>
+      <a className="brand" href="#" aria-label="Складень — на главную"><span className="brand-lockup"><svg className="brand-emblem" viewBox="0 0 180 72" aria-hidden="true"><defs><pattern id="crumb" width="13" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="currentColor"/><circle cx="9" cy="7" r="1.1" fill="currentColor"/><path d="M5 10l2-2" stroke="currentColor" strokeWidth="1"/></pattern></defs><path d="M8 58C15 26 48 5 89 5s75 21 83 53H8Z" fill="url(#crumb)" stroke="currentColor" strokeWidth="2"/><path d="M36 49c6-17 16-25 31-31M76 48c7-21 17-31 31-38M117 49c7-18 17-27 31-32" fill="none" stroke="var(--paper)" strokeWidth="8" strokeLinecap="round"/><path d="M5 62Q90 69 175 62L168 70H12Z" fill="currentColor"/></svg><b className="brand-name">СКЛАДЕНЬ</b><small>ПЕКАРНЯ + ВКУСЫ</small></span></a>
       <nav><a href="#catalog">Каталог</a><a href="#about">О пекарне</a><a href="#business">Для компаний</a><a href="#contacts">Контакты</a></nav>
       <button className="header-cart" onClick={()=>setCartOpen(true)}>Корзина <span>{count}</span></button>
     </header>
@@ -102,7 +102,7 @@ export default function Home() {
       <div className="hero-copy">
         <p className="kicker"><i/> ПЕКАРНЯ · ХЛЕБ · ВЫПЕЧКА</p>
         <h1>Не складываем хлеб.<br/><em>Складываем вкус.</em></h1>
-        <p className="hero-lead">Не складываем хлеб — складываем вкус. Фирменные складни, хлеб на закваске, выпечка и кондитерские изделия пекарни «Складень».</p>
+        <p className="hero-lead">ПЕКАРНЯ + ВКУСЫ. Фирменные складни, хлеб, выпечка и кондитерские изделия — каждый день с уважением к ремеслу.</p>
         <div className="hero-actions"><a className="button-dark" href="#catalog">Смотреть каталог <span>↗</span></a><a className="text-link" href="#about">Познакомиться с нами</a></div>
         <div className="hero-note"><span>01 / 06</span><span>СДЕЛАНО С УВАЖЕНИЕМ К РЕМЕСЛУ</span></div>
       </div>
@@ -149,7 +149,7 @@ export default function Home() {
 
     <footer id="contacts">
       <div className="footer-top"><div><a className="brand footer-brand" href="#"><span><b className="brand-name">СКЛАДЕНЬ</b><small>ПЕКАРНЯ · МОСКВА</small></span></a><h2>Хлеб есть <em>жизнь.</em></h2></div><div className="footer-contact"><p className="kicker">БУДЕМ НА СВЯЗИ</p><a href="tel:+79969167070">+7 (996) 916-70-70</a><a href="mailto:zakaz@складень.рф">zakaz@складень.рф</a><a href="mailto:info@складень.рф">info@складень.рф</a></div><div className="footer-contact"><p className="kicker">ЖДЁМ В ГОСТИ</p><p>Москва, Краснопресненская наб., 14<br/>НЦ «Россия», Гастрономические Ряды</p><p>Вт–Вс · 10:00–20:00</p><a href="https://yandex.ru/maps/?text=Москва%2C%20Краснопресненская%20набережная%2C%2014" target="_blank" rel="noreferrer">Построить маршрут ↗</a></div></div>
-      <div className="footer-bottom"><span>© СКЛАДЕНЬ · ООО «ЗВЕЗДА»</span><a href="https://skladen.ru/order" target="_blank" rel="noreferrer">Действующий сайт ↗</a><span>КОНЦЕПТ НОВОГО САЙТА</span></div>
+      <div className="footer-bottom"><span>© СКЛАДЕНЬ · ООО «ЗВЕЗДА»</span><a href="https://skladen.ru/order" target="_blank" rel="noreferrer">Действующий сайт ↗</a><span>ПЕКАРНЯ + ВКУСЫ</span></div>
     </footer>
 
     {count>0&&<button className="floating-cart" onClick={()=>setCartOpen(true)}><span>Корзина · {count}</span><b>{money(total)}</b><i>↗</i></button>}
