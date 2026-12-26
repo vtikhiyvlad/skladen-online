@@ -93,7 +93,7 @@ export default function Home() {
   return <main>
     <div className="announcement">ПЕКАРНЯ «СКЛАДЕНЬ» <span>ХЛЕБ ЕСТЬ ЖИЗНЬ</span><a href="#order-info">УСЛОВИЯ ЗАКАЗА ↗</a></div>
     <header className="site-header">
-      <a className="brand" href="#" aria-label="Складень — на главную"><span className="brand-mark">С.</span><span>СКЛАДЕНЬ<small>ПЕКАРНЯ · МОСКВА</small></span></a>
+      <a className="brand" href="#" aria-label="Складень — на главную"><span><b className="brand-name">СКЛАДЕНЬ</b><small>ПЕКАРНЯ · МОСКВА</small></span></a>
       <nav><a href="#catalog">Каталог</a><a href="#about">О пекарне</a><a href="#business">Для компаний</a><a href="#contacts">Контакты</a></nav>
       <button className="header-cart" onClick={()=>setCartOpen(true)}>Корзина <span>{count}</span></button>
     </header>
