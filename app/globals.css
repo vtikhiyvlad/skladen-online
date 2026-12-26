@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{--paper:#f4f0e7;--paper2:#e9e1d3;--ink:#24231f;--muted:#77736a;--accent:#a94e32;--line:#d7cfc1;--olive:#62664d}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.announcement{height:30px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 6vw;font-size:9px;letter-spacing:.16em}.announcement span{color:#d6b79a}.site-header{height:82px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#f4f0e7f2;backdrop-filter:blur(14px);z-index:20}.brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.12em}.brand small{display:block;font-size:8px;font-weight:500;letter-spacing:.18em;color:var(--muted);margin-top:5px}.brand-name{display:block;font-size:17px;font-weight:700;letter-spacing:.16em}.brand small{display:block;font-size:8px;font-weight:500;letter-spacing:.18em;color:var(--muted);margin-top:5px}.site-header nav{display:flex;gap:32px;font-size:12px}.site-header nav a:hover,.text-link:hover,.under-link:hover{color:var(--accent)}.header-cart{border:1px solid var(--ink);background:transparent;padding:10px 15px;font-size:11px}.header-cart span{display:inline-grid;place-items:center;margin-left:12px;width:20px;height:20px;background:var(--ink);color:white;border-radius:50%}
 .hero{padding:72px 8vw 24px;display:grid;grid-template-columns:1fr .94fr;gap:5vw;position:relative;min-height:640px}.hero-copy{align-self:center;padding-bottom:35px}.kicker{font-size:9px;font-weight:700;letter-spacing:.2em;color:var(--accent);margin:0 0 22px}.kicker i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:8px}.hero h1{font-size:clamp(46px,6.1vw,86px);line-height:1.02;letter-spacing:-.07em;font-weight:500;margin:0 0 28px}.hero h1 em,h2 em,.footer-top h2 em{font-family:'Playfair Display',serif;font-weight:500}.hero-lead{font-size:14px;line-height:1.85;color:var(--muted);max-width:430px}.hero-actions{display:flex;align-items:center;gap:28px;margin-top:35px}.button-dark,.button-light{display:inline-flex;align-items:center;justify-content:space-between;gap:35px;padding:17px 20px;background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}.button-dark:hover{background:var(--accent);border-color:var(--accent)}.button-dark span{font-size:16px}.text-link,.under-link{font-size:11px;border-bottom:1px solid var(--line);padding-bottom:5px}.hero-note{display:flex;justify-content:space-between;max-width:470px;margin-top:75px;color:var(--muted);font-size:8px;letter-spacing:.16em}.hero-photo{height:480px;position:relative;background:var(--paper2);overflow:hidden}.hero-photo>img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--paper2)}.photo-stamp{position:absolute;top:25px;right:25px;width:105px;height:105px;border:1px solid #f4f0e7;border-radius:50%;color:#f4f0e7;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(12deg)}.photo-stamp span{font-size:8px;letter-spacing:.2em}.photo-stamp b{font-family:'Playfair Display',serif;font-size:18px;line-height:.95;text-align:center;margin:5px}.photo-stamp i{font-style:normal;font-size:15px}.photo-caption{position:absolute;bottom:20px;left:20px;color:white;font-size:9px;letter-spacing:.18em;line-height:1.6;text-shadow:0 1px 5px #0008}.hero-bottom{grid-column:1/-1;display:flex;justify-content:space-between;margin-top:26px;padding-top:14px;border-top:1px solid var(--line);font-size:8px;letter-spacing:.16em;color:var(--muted)}
@@ -101,3 +101,50 @@ body{font-family:'Manrope',sans-serif}
 .product-card h3{font-family:'Manrope',sans-serif}
 .kicker,.product-meta{color:#555}
 @media(max-width:650px){.brand-lockup{min-width:112px}.brand-emblem{width:50px;height:22px}.brand-name{font-size:14px}.brand-lockup small{font-size:6px;letter-spacing:.28em}.site-header{padding:0 14px}}
+
+
+/* SKLADEN brand correction — cool white, neutral black, no warm bakery palette */
+:root{
+ --paper:#f8f9fa;
+ --paper2:#eef1f3;
+ --ink:#17191c;
+ --muted:#69717a;
+ --accent:#17191c;
+ --line:#dce1e5;
+ --olive:#20252a;
+}
+html,body{background:#f8f9fa;color:#17191c;font-family:'Manrope',Arial,sans-serif}
+.site-header{background:rgba(248,249,250,.96);border-color:#dce1e5}
+.announcement{background:#17191c;color:#f8f9fa}
+.announcement span{color:#d7dce0}
+.brand,.brand-name,.brand-lockup{color:#17191c}
+.brand small{color:#69717a}
+.hero-photo{background:#eef1f3}
+.hero-photo>img{background:#eef1f3}
+.photo-stamp{border-color:#f8f9fa;color:#f8f9fa}
+.kicker,.kicker i{color:#17191c}
+.kicker i{background:#17191c}
+.hero h1 em,h2 em,.footer-top h2 em,.panel-head h2 em{font-family:'Manrope',Arial,sans-serif;font-style:normal;font-weight:700}
+.intro-band{background:#eef1f3}
+.product-visual,.business-photo{background:#eef1f3}
+.product-visual[class*="plain-"]{background:#eef1f3}
+.plain-0,.plain-1,.plain-2,.plain-3,.plain-4{background:#eef1f3}
+.visual-type{color:#454c53}
+.visual-type b{font-family:'Manrope',Arial,sans-serif;font-weight:700}
+.product-badge{background:#17191c;color:#fff}
+.product-meta,.product-bottom button{color:#17191c}
+.category-list button.selected,.category-list button:hover{background:#17191c;color:#fff;border-color:#17191c}
+.search-box span{color:#17191c}
+.button-dark,.header-cart span,.floating-cart{background:#17191c;color:#fff;border-color:#17191c}
+.button-dark:hover{background:#353b42;border-color:#353b42}
+.order-strip{background:#20252a;color:#f8f9fa}
+.order-strip .section-index,.order-strip .kicker{color:#d7dce0}
+.button-light{background:#f8f9fa;color:#17191c;border-color:#f8f9fa}
+.footer-brand,.footer-brand .brand-name{color:#f8f9fa}
+.footer-brand small{color:#c3c9ce}
+.footer-contact .kicker{color:#d7dce0}
+.floating-cart i{color:#d7dce0}
+@media(max-width:700px){
+ .site-header{background:#f8f9fa}
+ .hero-photo,.product-visual,.business-photo{background:#eef1f3}
+}
