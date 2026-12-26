@@ -125,7 +125,7 @@ export default function Home() {
       <div className="catalog-tools"><div className="category-list">{categories.map(c=><button key={c} className={category===c?"selected":""} onClick={()=>setCategory(c)}>{c}</button>)}</div><label className="search-box"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Найти в каталоге"/></label></div>
       <div className="result-line"><span>{category==="Все"?"ВСЯ ВИТРИНА":category.toUpperCase()}</span><span>{filtered.length} ПОЗИЦИЙ</span></div>
       <div className="product-grid">{filtered.map((p,i)=><article className="product-card" key={p.id}>
-        <div className={"product-visual visual-"+(p.image?"photo":"plain-"+(p.id%5))}>
+        <div className={"product-visual "+(p.image?"photo":"plain-"+(p.id%5))}>
           {p.image ? <img src={p.image} alt={p.name}/> : <div className="visual-type"><span>СКЛАДЕНЬ</span><b>{p.category==="Складни"?"ВКУС":p.category==="Слойки"?"СЛОЙКА":p.category==="Сдоба"?"ТЕПЛО":p.category==="Кондитерка"?"СЛАДКО":"К ЧАЮ"}</b><i>✳</i></div>}
           {p.badge && <span className="product-badge">{p.badge}</span>}
           <span className="product-number">{String(p.id).padStart(2,"0")}</span>
