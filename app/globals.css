@@ -74,3 +74,30 @@ img{max-width:100%}
 /* Preserve the original product cut-out photography */
 .product-visual.photo{background:var(--paper2)}
 .product-visual.photo img{object-fit:contain;padding:12px}
+
+/* SKLADEN brand identity: monochrome, geometric, craft-led */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap');
+:root{--paper:#f7f7f4;--paper2:#ecece8;--ink:#111;--muted:#666;--accent:#111;--line:#d5d5d0;--olive:#444}
+body{font-family:'Manrope',sans-serif}
+.site-header{background:rgba(247,247,244,.96)}
+.brand{gap:0;display:flex;align-items:center}
+.brand-lockup{display:flex;flex-direction:column;align-items:center;line-height:1;color:#111;min-width:132px}
+.brand-emblem{width:62px;height:26px;margin-bottom:1px}
+.brand-name{font-family:'Montserrat',sans-serif;font-size:17px;font-weight:800;letter-spacing:.13em;line-height:1.05}
+.brand-lockup small{font-family:'Montserrat',sans-serif;font-size:7px;letter-spacing:.34em;font-weight:600;margin-top:5px;color:#111;white-space:nowrap}
+.footer-brand .brand-lockup{color:#fff}
+.footer-brand .brand-name,.footer-brand .brand-lockup small{color:#fff}
+.footer-brand .brand-emblem{color:#fff}
+.site-header nav a:hover,.text-link:hover,.under-link:hover{color:#555}
+.announcement{background:#111;color:#fff}
+.announcement span{color:#ddd}
+.button-dark,.header-cart span{background:#111;color:#fff}
+.button-light{border-color:#111;color:#111}
+.hero h1,.intro-band h2,.catalog-heading h2,.order-strip h2,.business-copy h2{font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:-.07em}
+.hero-photo{background:#f7f7f4}
+.photo-stamp{border-color:#111;color:#111}
+.product-visual{background:#efefeb}
+.product-visual.photo{background:#efefeb}
+.product-card h3{font-family:'Manrope',sans-serif}
+.kicker,.product-meta{color:#555}
+@media(max-width:650px){.brand-lockup{min-width:112px}.brand-emblem{width:50px;height:22px}.brand-name{font-size:14px}.brand-lockup small{font-size:6px;letter-spacing:.28em}.site-header{padding:0 14px}}
