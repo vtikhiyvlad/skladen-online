@@ -102,7 +102,7 @@ export default function Home() {
       <div className="hero-copy">
         <p className="kicker"><i/> ПЕКАРНЯ · ХЛЕБ · ВЫПЕЧКА</p>
         <h1>Не складываем хлеб.<br/><em>Складываем вкус.</em></h1>
-        <p className="hero-lead">Хлеб, выпечка и наши фирменные складни. Собираем простые ингредиенты в сочетания, которые хочется запомнить.</p>
+        <p className="hero-lead">Не складываем хлеб — складываем вкус. Фирменные складни, хлеб на закваске, выпечка и кондитерские изделия пекарни «Складень».</p>
         <div className="hero-actions"><a className="button-dark" href="#catalog">Смотреть каталог <span>↗</span></a><a className="text-link" href="#about">Познакомиться с нами</a></div>
         <div className="hero-note"><span>01 / 06</span><span>СДЕЛАНО С УВАЖЕНИЕМ К РЕМЕСЛУ</span></div>
       </div>
