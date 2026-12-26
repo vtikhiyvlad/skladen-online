@@ -66,3 +66,7 @@ img{max-width:100%}
   .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .intro-band,.order-strip{grid-template-columns:1fr 1.2fr 1fr}
 }
+
+.order-warning{margin:0;padding:12px 14px;background:#f1dfd5;color:#8f3f2a;font-size:11px;line-height:1.5}
+.checkout-button:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(1)}
+.footer-brand .brand-name{color:var(--paper)}
